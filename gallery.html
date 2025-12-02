@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Cheeku Classes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-pink-600">Cheeku Classes</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-pink-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-pink-600 transition">About</a>
+                    <a href="classes.html" class="text-gray-700 hover:text-pink-600 transition">Classes</a>
+                    <a href="schedule.html" class="text-gray-700 hover:text-pink-600 transition">Schedule & Fees</a>
+                    <a href="testimonials.html" class="text-gray-700 hover:text-pink-600 transition">Testimonials</a>
+                    <a href="gallery.html" class="text-pink-600 font-semibold">Gallery</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-pink-600 transition">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-pink-600">Home</a>
+                <a href="about.html" class="block py-2 text-gray-700 hover:text-pink-600">About</a>
+                <a href="classes.html" class="block py-2 text-gray-700 hover:text-pink-600">Classes</a>
+                <a href="schedule.html" class="block py-2 text-gray-700 hover:text-pink-600">Schedule & Fees</a>
+                <a href="testimonials.html" class="block py-2 text-gray-700 hover:text-pink-600">Testimonials</a>
+                <a href="gallery.html" class="block py-2 text-pink-600 font-semibold">Gallery</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-pink-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-gradient-to-br from-pink-50 to-blue-50 py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Gallery</h1>
+                <p class="text-xl text-gray-600">A glimpse into our learning journey</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                
+                <!-- Classroom Activities -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Classroom Activities</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Image 1 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/classroom1/400/300.jpg" alt="Interactive Learning Session" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Interactive Learning Session</h3>
+                                <p class="text-gray-600 text-sm mt-1">Students engaged in group discussion</p>
+                            </div>
+                        </div>
+
+                        <!-- Image 2 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/classroom2/400/300.jpg" alt="Science Experiment" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Science Experiment</h3>
+                                <p class="text-gray-600 text-sm mt-1">Hands-on learning experience</p>
+                            </div>
+                        </div>
+
+                        <!-- Image 3 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/classroom3/400/300.jpg" alt="Math Problem Solving" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Math Problem Solving</h3>
+                                <p class="text-gray-600 text-sm mt-1">Students working on math problems</p>
+                            </div>
+                        </div>
+
+                        <!-- Image 4 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/classroom4/400/300.jpg" alt="English Reading Class" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">English Reading Class</h3>
+                                <p class="text-gray-600 text-sm mt-1">Improving reading comprehension</p>
+                            </div>
+                        </div>
+
+                        <!-- Image 5 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/classroom5/400/300.jpg" alt="Art and Craft Activity" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Art and Craft Activity</h3>
+                                <p class="text-gray-600 text-sm mt-1">Creative expression through art</p>
+                            </div>
+                        </div>
+
+                        <!-- Image 6 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/classroom6/400/300.jpg" alt="Group Study Session" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Group Study Session</h3>
+                                <p class="text-gray-600 text-sm mt-1">Collaborative learning environment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Achievements -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Student Achievements</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Achievement 1 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/achievement1/300/400.jpg" alt="Science Fair Winner" class="w-full h-48 object-cover">
+                            <div class="p-3 bg-white">
+                                <h3 class="font-semibold text-gray-800 text-sm">Science Fair Winner</h3>
+                                <p class="text-gray-600 text-xs mt-1">District level competition</p>
+                            </div>
+                        </div>
+
+                        <!-- Achievement 2 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/achievement2/300/400.jpg" alt="Math Olympiad" class="w-full h-48 object-cover">
+                            <div class="p-3 bg-white">
+                                <h3 class="font-semibold text-gray-800 text-sm">Math Olympiad</h3>
+                                <p class="text-gray-600 text-xs mt-1">Silver medal winner</p>
+                            </div>
+                        </div>
+
+                        <!-- Achievement 3 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/achievement3/300/400.jpg" alt="Essay Competition" class="w-full h-48 object-cover">
+                            <div class="p-3 bg-white">
+                                <h3 class="font-semibold text-gray-800 text-sm">Essay Competition</h3>
+                                <p class="text-gray-600 text-xs mt-1">First prize winner</p>
+                            </div>
+                        </div>
+
+                        <!-- Achievement 4 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/achievement4/300/400.jpg" alt="Art Exhibition" class="w-full h-48 object-cover">
+                            <div class="p-3 bg-white">
+                                <h3 class="font-semibold text-gray-800 text-sm">Art Exhibition</h3>
+                                <p class="text-gray-600 text-xs mt-1">Best artwork award</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events and Celebrations -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Events and Celebrations</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Event 1 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/event1/600/400.jpg" alt="Annual Day Celebration" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Annual Day Celebration</h3>
+                                <p class="text-gray-600 text-sm mt-1">Students performing cultural activities</p>
+                            </div>
+                        </div>
+
+                        <!-- Event 2 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/event2/600/400.jpg" alt="Science Exhibition" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Science Exhibition</h3>
+                                <p class="text-gray-600 text-sm mt-1">Showcasing innovative projects</p>
+                            </div>
+                        </div>
+
+                        <!-- Event 3 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/event3/600/400.jpg" alt="Independence Day" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Independence Day</h3>
+                                <p class="text-gray-600 text-sm mt-1">Patriotic performances and activities</p>
+                            </div>
+                        </div>
+
+                        <!-- Event 4 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/event4/600/400.jpg" alt="Farewell Party" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Farewell Party</h3>
+                                <p class="text-gray-600 text-sm mt-1">Bidding goodbye to our senior students</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Teaching Moments -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Teaching Moments</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Teaching Moment 1 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/teaching1/400/300.jpg" alt="One-on-One Guidance" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">One-on-One Guidance</h3>
+                                <p class="text-gray-600 text-sm mt-1">Personal attention to every student</p>
+                            </div>
+                        </div>
+
+                        <!-- Teaching Moment 2 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/teaching2/400/300.jpg" alt="Practical Demonstration" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Practical Demonstration</h3>
+                                <p class="text-gray-600 text-sm mt-1">Learning by doing</p>
+                            </div>
+                        </div>
+
+                        <!-- Teaching Moment 3 -->
+                        <div class="gallery-item rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://picsum.photos/seed/teaching3/400/300.jpg" alt="Interactive Whiteboard" class="w-full h-64 object-cover">
+                            <div class="p-4 bg-white">
+                                <h3 class="font-semibold text-gray-800">Interactive Whiteboard</h3>
+                                <p class="text-gray-600 text-sm mt-1">Modern teaching methods</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Gallery -->
+                <div class="bg-gray-50 rounded-lg p-8">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Video Gallery</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Video 1 -->
+                        <div class="bg-white rounded-lg shadow-lg p-6">
+                            <div class="aspect-w-16 aspect-h-9 bg-gray-200 rounded-lg flex items-center justify-center mb-4">
+                                <div class="text-center">
+                                    <svg class="w-16 h-16 text-gray-400 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <p class="text-gray-600">Student Testimonial</p>
+                                </div>
+                            </div>
+                            <h3 class="font-semibold text-gray-800">Student Success Stories</h3>
+                            <p class="text-gray-600 text-sm mt-1">Hear from our students about their learning experience</p>
+                        </div>
+
+                        <!-- Video 2 -->
+                        <div class="bg-white rounded-lg shadow-lg p-6">
+                            <div class="aspect-w-16 aspect-h-9 bg-gray-200 rounded-lg flex items-center justify-center mb-4">
+                                <div class="text-center">
+                                    <svg class="w-16 h-16 text-gray-400 mx-auto mb-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <p class="text-gray-600">Classroom Tour</p>
+                                </div>
+                            </div>
+                            <h3 class="font-semibold text-gray-800">Virtual Classroom Tour</h3>
+                            <p class="text-gray-600 text-sm mt-1">Take a look at our learning environment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-br from-pink-50 to-blue-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Want to See More?</h2>
+            <p class="text-xl text-gray-600 mb-8">Visit us to experience our learning environment firsthand</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-pink-600 text-white px-8 py-3 rounded-full hover:bg-pink-700 transition transform hover:scale-105">
+                    Schedule a Visit
+                </a>
+                <a href="testimonials.html" class="bg-blue-600 text-white px-8 py-3 rounded-full hover:bg-blue-700 transition transform hover:scale-105">
+                    Read Testimonials
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-pink-400 mb-4">Cheeku Classes</h3>
+                    <p class="text-gray-300">Building strong foundations for students up to class 8</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-pink-400">About</a></li>
+                        <li><a href="classes.html" class="text-gray-300 hover:text-pink-400">Classes</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-pink-400">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Location</h4>
+                    <p class="text-gray-300">Shahjahanpur, Uttar Pradesh, India</p>
+                    <p class="text-gray-300 mt-2">Contact: +91 XXXXX XXXXX</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 Cheeku Classes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule & Fees - Cheeku Classes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-pink-600">Cheeku Classes</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-pink-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-pink-600 transition">About</a>
+                    <a href="classes.html" class="text-gray-700 hover:text-pink-600 transition">Classes</a>
+                    <a href="schedule.html" class="text-pink-600 font-semibold">Schedule & Fees</a>
+                    <a href="testimonials.html" class="text-gray-700 hover:text-pink-600 transition">Testimonials</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-pink-600 transition">Gallery</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-pink-600 transition">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-pink-600">Home</a>
+                <a href="about.html" class="block py-2 text-gray-700 hover:text-pink-600">About</a>
+                <a href="classes.html" class="block py-2 text-gray-700 hover:text-pink-600">Classes</a>
+                <a href="schedule.html" class="block py-2 text-pink-600 font-semibold">Schedule & Fees</a>
+                <a href="testimonials.html" class="block py-2 text-gray-700 hover:text-pink-600">Testimonials</a>
+                <a href="gallery.html" class="block py-2 text-gray-700 hover:text-pink-600">Gallery</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-pink-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-gradient-to-br from-pink-50 to-blue-50 py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Schedule & Fees</h1>
+                <p class="text-xl text-gray-600">Flexible timing and affordable pricing</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Class Schedule</h2>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse bg-white rounded-lg shadow-lg">
+                        <thead>
+                            <tr class="bg-pink-600 text-white">
+                                <th class="px-6 py-4 text-left">Day</th>
+                                <th class="px-6 py-4 text-left">Time</th>
+                                <th class="px-6 py-4 text-left">Class</th>
+                                <th class="px-6 py-4 text-left">Subject</th>
+                                <th class="px-6 py-4 text-left">Duration</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Monday</td>
+                                <td class="px-6 py-4">4:00 PM - 5:30 PM</td>
+                                <td class="px-6 py-4">Class 1-2</td>
+                                <td class="px-6 py-4">All Subjects</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Monday</td>
+                                <td class="px-6 py-4">6:00 PM - 7:30 PM</td>
+                                <td class="px-6 py-4">Class 3-4</td>
+                                <td class="px-6 py-4">Math & Science</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Tuesday</td>
+                                <td class="px-6 py-4">4:00 PM - 5:30 PM</td>
+                                <td class="px-6 py-4">Class 5-6</td>
+                                <td class="px-6 py-4">English & Social</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Tuesday</td>
+                                <td class="px-6 py-4">6:00 PM - 7:30 PM</td>
+                                <td class="px-6 py-4">Class 7-8</td>
+                                <td class="px-6 py-4">Science</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Wednesday</td>
+                                <td class="px-6 py-4">4:00 PM - 5:30 PM</td>
+                                <td class="px-6 py-4">Class 3-4</td>
+                                <td class="px-6 py-4">English & Hindi</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Wednesday</td>
+                                <td class="px-6 py-4">6:00 PM - 7:30 PM</td>
+                                <td class="px-6 py-4">Class 5-6</td>
+                                <td class="px-6 py-4">Math & Science</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Thursday</td>
+                                <td class="px-6 py-4">4:00 PM - 5:30 PM</td>
+                                <td class="px-6 py-4">Class 1-2</td>
+                                <td class="px-6 py-4">All Subjects</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Thursday</td>
+                                <td class="px-6 py-4">6:00 PM - 7:30 PM</td>
+                                <td class="px-6 py-4">Class 7-8</td>
+                                <td class="px-6 py-4">Math</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Friday</td>
+                                <td class="px-6 py-4">4:00 PM - 5:30 PM</td>
+                                <td class="px-6 py-4">Class 5-6</td>
+                                <td class="px-6 py-4">Social Studies</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Friday</td>
+                                <td class="px-6 py-4">6:00 PM - 7:30 PM</td>
+                                <td class="px-6 py-4">Class 7-8</td>
+                                <td class="px-6 py-4">English</td>
+                                <td class="px-6 py-4">1.5 hours</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Saturday</td>
+                                <td class="px-6 py-4">10:00 AM - 12:00 PM</td>
+                                <td class="px-6 py-4">All Classes</td>
+                                <td class="px-6 py-4">Test & Revision</td>
+                                <td class="px-6 py-4">2 hours</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 schedule-row cursor-pointer">
+                                <td class="px-6 py-4 font-semibold">Sunday</td>
+                                <td class="px-6 py-4" colspan="4">Holiday</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="mt-8 bg-blue-50 rounded-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Special Features</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <div>
+                                <strong>Flexible Timing:</strong> Adjustments available based on student needs
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <div>
+                                <strong>Small Batch Size:</strong> Maximum 8 students per batch
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <div>
+                                <strong>Extra Classes:</strong> Before exams at no additional cost
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <div>
+                                <strong>Doubt Sessions:</strong> Available on request
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section class="py-16 bg-gradient-to-br from-pink-50 to-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Fee Structure</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Basic Plan -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                        <div class="text-center mb-6">
+                            <h3 class="text-2xl font-bold text-gray-800">Basic</h3>
+                            <p class="text-gray-600 mt-2">Class 1-2</p>
+                        </div>
+                        <div class="text-center mb-6">
+                            <div class="text-4xl font-bold text-pink-600">₹800</div>
+                            <div class="text-gray-600">per month</div>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>3 classes per week</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>All subjects covered</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>Weekly tests</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>Progress reports</span>
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="block w-full bg-pink-600 text-white text-center py-3 rounded-lg hover:bg-pink-700 transition">
+                            Enroll Now
+                        </a>
+                    </div>
+
+                    <!-- Standard Plan -->
+                    <div class="bg-white rounded-lg shadow-xl p-8 card-hover border-2 border-pink-500 relative">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                            <span class="bg-pink-500 text-white px-4 py-1 rounded-full text-sm">Popular</span>
+                        </div>
+                        <div class="text-center mb-6">
+                            <h3 class="text-2xl font-bold text-gray-800">Standard</h3>
+                            <p class="text-gray-600 mt-2">Class 3-5</p>
+                        </div>
+                        <div class="text-center mb-6">
+                            <div class="text-4xl font-bold text-pink-600">₹1000</div>
+                            <div class="text-gray-600">per month</div>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>4 classes per week</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>Subject-wise focus</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>Weekly tests & assignments</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>Parent meetings</span>
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="block w-full bg-pink-600 text-white text-center py-3 rounded-lg hover:bg-pink-700 transition">
+                            Enroll Now
+                        </a>
+                    </div>
+
+                    <!-- Advanced Plan -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                        <div class="text-center mb-6">
+                            <h3 class="text-2xl font-bold text-gray-800">Advanced</h3>
+                            <p class="text-gray-600 mt-2">Class 6-8</p>
+                        </div>
+                        <div class="text-center mb-6">
+                            <div class="text-4xl font-bold text-pink-600">₹1200</div>
+                            <div class="text-gray-600">per month</div>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>5 classes per week</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>Advanced curriculum</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>Exam preparation</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span>Personalized attention</span>
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="block w-full bg-pink-600 text-white text-center py-3 rounded-lg hover:bg-pink-700 transition">
+                            Enroll Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Payment Information -->
+                <div class="mt-12 bg-white rounded-lg shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Payment Information</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-4">Payment Methods</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Cash (Monthly)</li>
+                                <li>• Bank Transfer</li>
+                                <li>• UPI/PayTM</li>
+                                <li>• Google Pay</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-4">Payment Schedule</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Monthly: 1st to 5th of each month</li>
+                                <li>• Quarterly: 10% discount available</li>
+                                <li>• Half-yearly: 15% discount available</li>
+                                <li>• Annual: 20% discount available</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Have Questions About Fees?</h2>
+            <p class="text-xl text-gray-600 mb-8">Get in touch with us for detailed information</p>
+            <a href="contact.html" class="bg-pink-600 text-white px-8 py-3 rounded-full hover:bg-pink-700 transition transform hover:scale-105">
+                Contact Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-pink-400 mb-4">Cheeku Classes</h3>
+                    <p class="text-gray-300">Building strong foundations for students up to class 8</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-pink-400">About</a></li>
+                        <li><a href="classes.html" class="text-gray-300 hover:text-pink-400">Classes</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-pink-400">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Location</h4>
+                    <p class="text-gray-300">Shahjahanpur, Uttar Pradesh, India</p>
+                    <p class="text-gray-300 mt-2">Contact: +91 XXXXX XXXXX</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 Cheeku Classes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

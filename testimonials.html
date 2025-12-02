@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials - Cheeku Classes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-pink-600">Cheeku Classes</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-pink-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-pink-600 transition">About</a>
+                    <a href="classes.html" class="text-gray-700 hover:text-pink-600 transition">Classes</a>
+                    <a href="schedule.html" class="text-gray-700 hover:text-pink-600 transition">Schedule & Fees</a>
+                    <a href="testimonials.html" class="text-pink-600 font-semibold">Testimonials</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-pink-600 transition">Gallery</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-pink-600 transition">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-pink-600">Home</a>
+                <a href="about.html" class="block py-2 text-gray-700 hover:text-pink-600">About</a>
+                <a href="classes.html" class="block py-2 text-gray-700 hover:text-pink-600">Classes</a>
+                <a href="schedule.html" class="block py-2 text-gray-700 hover:text-pink-600">Schedule & Fees</a>
+                <a href="testimonials.html" class="block py-2 text-pink-600 font-semibold">Testimonials</a>
+                <a href="gallery.html" class="block py-2 text-gray-700 hover:text-pink-600">Gallery</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-pink-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-gradient-to-br from-pink-50 to-blue-50 py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Student Testimonials</h1>
+                <p class="text-xl text-gray-600">Hear from our students and parents</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                
+                <!-- Parent Testimonials -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">What Parents Say</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Parent Testimonial 1 -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 testimonial-card">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-pink-200 rounded-full flex items-center justify-center mr-4">
+                                    <span class="text-pink-600 font-bold">SK</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Sunita Kumar</h4>
+                                    <p class="text-gray-600 text-sm">Parent of Rohan (Class 4)</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-3">
+                                <span class="text-yellow-400">★★★★★</span>
+                            </div>
+                            <p class="text-gray-600 italic">
+                                "Anshika has been teaching my son for 6 months now, and I've seen remarkable improvement in his grades. Her patient approach and clear explanations have made a huge difference. Rohan actually looks forward to his classes now!"
+                            </p>
+                        </div>
+
+                        <!-- Parent Testimonial 2 -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 testimonial-card">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-blue-200 rounded-full flex items-center justify-center mr-4">
+                                    <span class="text-blue-600 font-bold">RS</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Ramesh Singh</h4>
+                                    <p class="text-gray-600 text-sm">Parent of Priya (Class 6)</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-3">
+                                <span class="text-yellow-400">★★★★★</span>
+                            </div>
+                            <p class="text-gray-600 italic">
+                                "The personal attention my daughter receives at Cheeku Classes is unmatched. Anshika takes time to understand each child's learning style and adapts her teaching accordingly. Priya's confidence in math has grown tremendously."
+                            </p>
+                        </div>
+
+                        <!-- Parent Testimonial 3 -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 testimonial-card">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-green-200 rounded-full flex items-center justify-center mr-4">
+                                    <span class="text-green-600 font-bold">MP</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Meena Patel</h4>
+                                    <p class="text-gray-600 text-sm">Parent of Aman (Class 3)</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-3">
+                                <span class="text-yellow-400">★★★★★</span>
+                            </div>
+                            <p class="text-gray-600 italic">
+                                "I was worried about my son's English skills, but Anshika's creative teaching methods worked wonders. The weekly tests help us track progress, and the regular feedback keeps us informed. Highly recommended!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Testimonials -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">What Students Say</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Student Testimonial 1 -->
+                        <div class="bg-gradient-to-br from-pink-50 to-blue-50 rounded-lg shadow-lg p-6 testimonial-card">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-pink-200 rounded-full flex items-center justify-center mr-4">
+                                    <span class="text-pink-600 font-bold">RJ</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Rohan Jain</h4>
+                                    <p class="text-gray-600 text-sm">Class 4 Student</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-3">
+                                <span class="text-yellow-400">★★★★★</span>
+                            </div>
+                            <p class="text-gray-600 italic">
+                                "Cheeku didi makes learning so much fun! I used to be scared of math, but now I love solving problems. She explains everything with examples that I can understand easily."
+                            </p>
+                        </div>
+
+                        <!-- Student Testimonial 2 -->
+                        <div class="bg-gradient-to-br from-blue-50 to-green-50 rounded-lg shadow-lg p-6 testimonial-card">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-blue-200 rounded-full flex items-center justify-center mr-4">
+                                    <span class="text-blue-600 font-bold">PS</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Priya Sharma</h4>
+                                    <p class="text-gray-600 text-sm">Class 6 Student</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-3">
+                                <span class="text-yellow-400">★★★★★</span>
+                            </div>
+                            <p class="text-gray-600 italic">
+                                "The science experiments we do are amazing! Cheeku didi makes complex topics so simple. My grades have improved from C to A+ in just 3 months. Thank you didi!"
+                            </p>
+                        </div>
+
+                        <!-- Student Testimonial 3 -->
+                        <div class="bg-gradient-to-br from-green-50 to-yellow-50 rounded-lg shadow-lg p-6 testimonial-card">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-green-200 rounded-full flex items-center justify-center mr-4">
+                                    <span class="text-green-600 font-bold">AK</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Aman Kumar</h4>
+                                    <p class="text-gray-600 text-sm">Class 3 Student</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-3">
+                                <span class="text-yellow-400">★★★★★</span>
+                            </div>
+                            <p class="text-gray-600 italic">
+                                "I love going to Cheeku Classes! Didi is very kind and patient. She helps me with my homework and teaches me new things every day. English is now my favorite subject!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Success Stories -->
+                <div class="bg-gray-50 rounded-lg p-8">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Success Stories</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Success Story 1 -->
+                        <div class="bg-white rounded-lg p-6 shadow-md">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-pink-100 w-10 h-10 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-pink-600">📈</span>
+                                </div>
+                                <h3 class="font-semibold text-gray-800">Academic Excellence</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                15 students achieved 90%+ marks in their final exams
+                            </p>
+                            <div class="bg-gray-100 rounded p-3">
+                                <p class="text-sm text-gray-700">
+                                    "My daughter went from 60% to 92% in mathematics. The conceptual clarity she gained here is invaluable." - Parent of Class 7 student
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Success Story 2 -->
+                        <div class="bg-white rounded-lg p-6 shadow-md">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-blue-600">🏆</span>
+                                </div>
+                                <h3 class="font-semibold text-gray-800">Competition Winners</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                8 students won inter-school competitions
+                            </p>
+                            <div class="bg-gray-100 rounded p-3">
+                                <p class="text-sm text-gray-700">
+                                    "The confidence and skills my son gained here helped him win the district-level science exhibition." - Proud Parent
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Success Story 3 -->
+                        <div class="bg-white rounded-lg p-6 shadow-md">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-green-100 w-10 h-10 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-green-600">💪</span>
+                                </div>
+                                <h3 class="font-semibold text-gray-800">Confidence Building</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                25+ students showed remarkable improvement in confidence
+                            </p>
+                            <div class="bg-gray-100 rounded p-3">
+                                <p class="text-sm text-gray-700">
+                                    "My shy daughter now actively participates in class discussions and even leads group projects." - Happy Parent
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Success Story 4 -->
+                        <div class="bg-white rounded-lg p-6 shadow-md">
+                            <div class="flex items-center mb-4">
+                                <div class="bg-yellow-100 w-10 h-10 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-yellow-600">📚</span>
+                                </div>
+                                <h3 class="font-semibold text-gray-800">Love for Learning</h3>
+                            </div>
+                            <p class="text-gray-600 mb-3">
+                                Students now enjoy studying and learning new things
+                            </p>
+                            <div class="bg-gray-100 rounded p-3">
+                                <p class="text-sm text-gray-700">
+                                    "My son who hated studying now asks for extra practice sheets. That's the magic of Cheeku Classes!" - Parent
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistics -->
+                <div class="mt-16 text-center">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-8">Our Impact</h2>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                        <div class="bg-white rounded-lg p-6 shadow-lg">
+                            <div class="text-3xl font-bold text-pink-600 counter" data-target="95">0</div>
+                            <div class="text-gray-600">% Satisfaction Rate</div>
+                        </div>
+                        <div class="bg-white rounded-lg p-6 shadow-lg">
+                            <div class="text-3xl font-bold text-blue-600 counter" data-target="85">0</div>
+                            <div class="text-gray-600">% Grade Improvement</div>
+                        </div>
+                        <div class="bg-white rounded-lg p-6 shadow-lg">
+                            <div class="text-3xl font-bold text-green-600 counter" data-target="50">0</div>
+                            <div class="text-gray-600">+ Happy Students</div>
+                        </div>
+                        <div class="bg-white rounded-lg p-6 shadow-lg">
+                            <div class="text-3xl font-bold text-yellow-600 counter" data-target="100">0</div>
+                            <div class="text-gray-600">% Recommendation</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-br from-pink-50 to-blue-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Join Our Success Story</h2>
+            <p class="text-xl text-gray-600 mb-8">Give your child the best education they deserve</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="classes.html" class="bg-pink-600 text-white px-8 py-3 rounded-full hover:bg-pink-700 transition transform hover:scale-105">
+                    Explore Classes
+                </a>
+                <a href="contact.html" class="bg-blue-600 text-white px-8 py-3 rounded-full hover:bg-blue-700 transition transform hover:scale-105">
+                    Get Started Today
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-pink-400 mb-4">Cheeku Classes</h3>
+                    <p class="text-gray-300">Building strong foundations for students up to class 8</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-pink-400">About</a></li>
+                        <li><a href="classes.html" class="text-gray-300 hover:text-pink-400">Classes</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-pink-400">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Location</h4>
+                    <p class="text-gray-300">Shahjahanpur, Uttar Pradesh, India</p>
+                    <p class="text-gray-300 mt-2">Contact: +91 XXXXX XXXXX</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 Cheeku Classes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

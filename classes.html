@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes - Cheeku Classes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-pink-600">Cheeku Classes</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-pink-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-pink-600 transition">About</a>
+                    <a href="classes.html" class="text-pink-600 font-semibold">Classes</a>
+                    <a href="schedule.html" class="text-gray-700 hover:text-pink-600 transition">Schedule & Fees</a>
+                    <a href="testimonials.html" class="text-gray-700 hover:text-pink-600 transition">Testimonials</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-pink-600 transition">Gallery</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-pink-600 transition">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-pink-600">Home</a>
+                <a href="about.html" class="block py-2 text-gray-700 hover:text-pink-600">About</a>
+                <a href="classes.html" class="block py-2 text-pink-600 font-semibold">Classes</a>
+                <a href="schedule.html" class="block py-2 text-gray-700 hover:text-pink-600">Schedule & Fees</a>
+                <a href="testimonials.html" class="block py-2 text-gray-700 hover:text-pink-600">Testimonials</a>
+                <a href="gallery.html" class="block py-2 text-gray-700 hover:text-pink-600">Gallery</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-pink-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Classes Header -->
+    <section class="bg-gradient-to-br from-pink-50 to-blue-50 py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Our Classes</h1>
+                <p class="text-xl text-gray-600">Comprehensive education for Classes 1st to 8th</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Overview -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                    <!-- Class 1-2 -->
+                    <div class="bg-pink-50 rounded-lg p-6 card-hover">
+                        <div class="text-center mb-4">
+                            <div class="bg-pink-200 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <span class="text-2xl font-bold text-pink-600">1-2</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Primary Foundation</h3>
+                        </div>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="text-pink-600 mr-2">•</span>
+                                Basic Reading & Writing
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-600 mr-2">•</span>
+                                Numbers & Basic Math
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-600 mr-2">•</span>
+                                Environmental Studies
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-pink-600 mr-2">•</span>
+                                Art & Craft Activities
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Class 3-4 -->
+                    <div class="bg-blue-50 rounded-lg p-6 card-hover">
+                        <div class="text-center mb-4">
+                            <div class="bg-blue-200 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <span class="text-2xl font-bold text-blue-600">3-4</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Elementary Learning</h3>
+                        </div>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">•</span>
+                                English Grammar & Literature
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">•</span>
+                                Mathematics Fundamentals
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">•</span>
+                                Science Basics
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">•</span>
+                                Social Studies Introduction
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Class 5-6 -->
+                    <div class="bg-green-50 rounded-lg p-6 card-hover">
+                        <div class="text-center mb-4">
+                            <div class="bg-green-200 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <span class="text-2xl font-bold text-green-600">5-6</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Middle School</h3>
+                        </div>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">•</span>
+                                Advanced English
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">•</span>
+                                Mathematics & Pre-Algebra
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">•</span>
+                                General Science
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">•</span>
+                                History & Geography
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Class 7-8 -->
+                    <div class="bg-yellow-50 rounded-lg p-6 card-hover">
+                        <div class="text-center mb-4">
+                            <div class="bg-yellow-200 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <span class="text-2xl font-bold text-yellow-600">7-8</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Upper Middle</h3>
+                        </div>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                Comprehensive English
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                Algebra & Geometry
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                Physics, Chemistry, Biology
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                Civics & Economics
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Subject Details -->
+                <div class="bg-gray-50 rounded-lg p-8">
+                    <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">Subject-wise Curriculum</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Mathematics -->
+                        <div class="bg-white rounded-lg p-6 shadow-md">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                                <span class="bg-pink-100 w-8 h-8 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-pink-600 font-bold">∑</span>
+                                </span>
+                                Mathematics
+                            </h3>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Number Systems & Operations</li>
+                                <li>• Fractions, Decimals & Percentages</li>
+                                <li>• Algebra & Equations</li>
+                                <li>• Geometry & Mensuration</li>
+                                <li>• Data Handling & Graphs</li>
+                            </ul>
+                        </div>
+
+                        <!-- Science -->
+                        <div class="bg-white rounded-lg p-6 shadow-md">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                                <span class="bg-blue-100 w-8 h-8 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-blue-600 font-bold">⚛</span>
+                                </span>
+                                Science
+                            </h3>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Living Things & Environment</li>
+                                <li>• Matter & Materials</li>
+                                <li>• Force, Energy & Motion</li>
+                                <li>• Earth & Universe</li>
+                                <li>• Basic Physics & Chemistry</li>
+                            </ul>
+                        </div>
+
+                        <!-- English -->
+                        <div class="bg-white rounded-lg p-6 shadow-md">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                                <span class="bg-green-100 w-8 h-8 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-green-600 font-bold">Aa</span>
+                                </span>
+                                English
+                            </h3>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Reading Comprehension</li>
+                                <li>• Grammar & Vocabulary</li>
+                                <li>• Creative Writing</li>
+                                <li>• Literature & Poetry</li>
+                                <li>• Communication Skills</li>
+                            </ul>
+                        </div>
+
+                        <!-- Social Studies -->
+                        <div class="bg-white rounded-lg p-6 shadow-md">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                                <span class="bg-yellow-100 w-8 h-8 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-yellow-600 font-bold">🌍</span>
+                                </span>
+                                Social Studies
+                            </h3>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Indian History & Culture</li>
+                                <li>• World Geography</li>
+                                <li>• Civics & Government</li>
+                                <li>• Economics Basics</li>
+                                <li>• Current Affairs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaching Methods -->
+    <section class="py-16 bg-gradient-to-br from-pink-50 to-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Our Teaching Approach</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                            <span class="text-3xl">📝</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 mb-2">Interactive Learning</h3>
+                        <p class="text-gray-600">Engaging activities and discussions to make learning fun</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                            <span class="text-3xl">🎯</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 mb-2">Concept Focus</h3>
+                        <p class="text-gray-600">Building strong foundations with clear concepts</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                            <span class="text-3xl">📊</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 mb-2">Regular Assessment</h3>
+                        <p class="text-gray-600">Weekly tests and progress tracking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Ready to Start Learning?</h2>
+            <p class="text-xl text-gray-600 mb-8">Join our classes and build a strong foundation for your future</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="schedule.html" class="bg-pink-600 text-white px-8 py-3 rounded-full hover:bg-pink-700 transition transform hover:scale-105">
+                    View Schedule & Fees
+                </a>
+                <a href="contact.html" class="bg-blue-600 text-white px-8 py-3 rounded-full hover:bg-blue-700 transition transform hover:scale-105">
+                    Enroll Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-pink-400 mb-4">Cheeku Classes</h3>
+                    <p class="text-gray-300">Building strong foundations for students up to class 8</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-pink-400">About</a></li>
+                        <li><a href="classes.html" class="text-gray-300 hover:text-pink-400">Classes</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-pink-400">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Location</h4>
+                    <p class="text-gray-300">Shahjahanpur, Uttar Pradesh, India</p>
+                    <p class="text-gray-300 mt-2">Contact: +91 XXXXX XXXXX</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 Cheeku Classes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
